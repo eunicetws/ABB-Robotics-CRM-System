@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Russo+One&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Russo+One&display=swap');
+</style>
+<link rel="stylesheet" href="admin.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+<script src="session.js" defer></script>
+<script src="leadSR.js" defer></script>
+<title>ABB Robotics</title>
+<!--Header/ Navigation Bar-->
+<link rel="icon" href="images/logo.png">
+
+<header class="sticky-header">
+    <div class="logo">
+      <img src="images/logo.png" alt="ABB Robotics Logo" width="75" height="75">
+      <h1>ABB Robotics</h1>
+    </div>
+    <nav class="navbar">
+      <div class="nav-wrapper">
+        <ul class="navigation">
+            <li><a href="homepageAdmin.html">HOME</a></li>
+            <li><a href="customerAdmin.html">CUSTOMERS</a></li>
+            <li><a href="intAdmin.html">INTERACTIONS</a></li>
+            <li><a href="productsAdmin.html">PRODUCTS</a></li>
+            <li><a href="leadAdmin.html">LEADS</a></li>
+            <li><a href="salesAdmin.html">SALES</a></li>
+            <li><a href="accountsAdmin.html">ACCOUNTS</a></li>
+          </ul>
+      </div>
+      <div class="profile-icon">
+        <a href="login.html">
+        <span class="material-symbols-outlined header-icon">account_circle</span>
+        <section id="account" class="icon-dropdown-content">
+          <p id="account-status">You are not signed in</p>
+          <div class="account-buttons">
+            <button id="login-btn" class="account-btn">Log In</button>
+            <button id="signin-btn" class="account-btn">Sign Up</button>
+            <button id="logout-btn" class="account-btn hidden">Log Out</button>
+          </div>
+        </section>
+        </a>
+      </div>
+    </nav>
+</header>    
+</head>
+    <body>
+        <div class="header-controls">
+            <div class="title">
+                <h1>Leads</h1>
+            </div>
+            <div class="search">
+                <form action="#">
+                    <input type="text" placeholder="Search..." name="search">
+                    <button>
+                        <span class="material-symbols-outlined">search</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div class="leads">
+        <table>
+            <thead>
+            <tr>
+                <th>Lead ID</th>
+                <th>Short Description</th>
+                <th>Account</th>
+                <th>Priority</th>
+                <th>State</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+            </thead>
+            <tbody>
+            </tbody>
+            </table>
+        </div>
+</body>
+</html>

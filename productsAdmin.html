@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Russo+One&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Russo+One&display=swap');
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="styles.css">
+    <title>ABB Robotics</title>
+    <link rel="icon" href="images/logo.png">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <header class="sticky-header">
+        <div class="logo">
+          <img src="images/logo.png" alt="ABB Robotics Logo" width="75" height="75">
+          <h1>ABB Robotics</h1>
+        </div>
+        <nav class="navbar">
+          <div class="nav-wrapper">
+            <ul class="navigation">
+              <li><a href="homepageAdmin.html">HOME</a></li>
+              <li><a href="customerAdmin.html">CUSTOMERS</a></li>
+              <li><a href="intAdmin.html">INTERACTIONS</a></li>
+              <li><a href="productsAdmin.html">PRODUCTS</a></li>
+              <li><a href="leadAdmin.html">LEADS</a></li>
+              <li><a href="salesAdmin.html">SALES</a></li>
+              <li><a href="accountsAdmin.html">ACCOUNTS</a></li>
+            </ul>
+          </div>
+          <div class="profile-icon">
+            <a href="login.html">
+              <span class="material-symbols-outlined header-icon">account_circle</span>
+              <section id="account" class="icon-dropdown-content">
+                <p id="account-status">You are not signed in</p>
+                <div class="account-buttons">
+                  <button id="login-btn" class="account-btn">Log In</button>
+                  <button id="signin-btn" class="account-btn">Sign Up</button>
+                  <button id="logout-btn" class="account-btn hidden">Log Out</button>
+                </div>
+              </section>
+            </a>
+          </div>
+        </nav>
+      </header>
+
+      <div class="main">
+        <div class="header-controls">
+            <div class="title">
+                <h1>Products</h1>
+            </div>
+            <div class="search">
+                <form action="#">
+                    <input type="text" placeholder="Search..." name="search">
+                    <button>
+                        <span class="material-symbols-outlined">search</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+        <div class="button-container">
+            <button class="toggle-form-btn" onclick="showProductForm()">Add a Product</button>
+        </div>
+    </div>
+
+    <!-- Product Creation Form (Modal-like) -->
+    <div id="productForm" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeProductForm()">×</span>
+            <h2>Create Product</h2>
+            <form id="createProductForm" method="POST" action="products.php">
+                <div class="form-grid">
+                    <!-- Left Column -->
+                    <div class="form-column">
+                        <div class="textbox">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name">Product Name *</label>
+                        </div>
+                        <div class="textbox">
+                            <input type="text" id="margin" name="margin" value="RM 0.00" readonly>
+                            <label for="margin">Your Margin</label>
+                        </div>
+                    </div>
+                    <!-- Right Column -->
+                    <div class="form-column">
+                        <div class="textbox">
+                            <input type="number" id="unitCost" name="unitCost" step="0.01" min="0" required>
+                            <label for="unitCost">Unit Cost (RM) *</label>
+                        </div>
+                        <div class="textbox">
+                            <input type="number" id="unitPrice" name="unitPrice" step="0.01" min="0" required>
+                            <label for="unitPrice">Unit Price (RM) *</label>
+                        </div>
+                    </div>
+                </div>
+                <!-- Full-width fields -->
+                <div class="textbox full-width">
+                    <textarea id="description" name="description" rows="3"></textarea>
+                    <label for="description">Description</label>
+                </div>
+                <div class="form-buttons">
+                    <button type="submit" class="btn">Create Product</button>
+                    <button type="button" class="btn-cancel" onclick="closeProductForm()">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Display Products -->
+    <div class="info">
+        <table>
+            <thead>
+                <tr>
+                    <th>Product ID</th>
+                    <th>Product Name</th>
+                    <th>Description</th>
+                    <th>Unit Cost (RM)</th>
+                    <th>Unit Price (RM)</th>
+                    <th>Margin (RM)</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+
+            </tbody>
+        </table>
+    </div>
+
+    <script src="products.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Russo+One&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Russo+One&display=swap');
+    </style> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="stylesheet" href="login.css" />
+    <title>ABB Robotics</title>
+    <link rel="icon" href="images/icon.png">
+    <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="tab-header">
+            <div class="tab active" onclick="showTab('admin')">Admin</div>
+            <div class="tab" onclick="showTab('sales')">Sales</div>
+        </div>
+
+        <div class="tab-content active" id="admin">
+            <div class="login-box">
+                <div class="head">
+                    <img src="images/tophat-crown.png" alt="tophat-crown" class="tophat-crown">
+                    <img src="images/tophat-brim.png" alt="tophat-brim" class="tophat-brim">
+                    <img src="images/face.png" alt="face" class="face">
+                    <div class="eyes">
+                        <img src="images/eyebrows.png" alt="eyebrows" class="eyebrows">
+                        <img src="images/left-eye.png" alt="left-eye" class="left-eye">
+                        <img src="images/right-eye.png" alt="right-eye" class="right-eye">
+                    </div>
+                    <img src="images/mustache.png" alt="mustache" class="mustache">
+                </div>
+                <h2>Admin Login</h2>
+                <form id="admin-login-form">
+                    <div class="textbox">
+                        <input type="text" id="admin-username" name="admin-username" required>
+                        <label for="admin-username">Username</label>
+                    </div>
+                    <div class="textbox">
+                        <input type="password" id="admin-password" name="admin-password" required>
+                        <label for="admin-password">Password</label>
+                    </div>                    
+                    <button type="submit" class="btn">Login</button>
+                </form>
+                <p class="form-footer">
+                    Not a member yet? <a href="#" onclick="showTab('admin-signup')" style="color: #3e474a; text-decoration: underline;">Sign Up</a>
+                </p>
+            </div>
+        </div>
+
+        <div class="tab-content" id="admin-signup">
+            <div class="login-box">
+                <div class="head">
+                    <img src="images/tophat-crown.png" alt="tophat-crown" class="tophat-crown">
+                    <img src="images/tophat-brim.png" alt="tophat-brim" class="tophat-brim">
+                    <img src="images/face.png" alt="face" class="face">
+                    <div class="eyes">
+                        <img src="images/eyebrows.png" alt="eyebrows" class="eyebrows">
+                        <img src="images/left-eye.png" alt="left-eye" class="left-eye">
+                        <img src="images/right-eye.png" alt="right-eye" class="right-eye">
+                    </div>
+                    <img src="images/mustache.png" alt="mustache" class="mustache">
+                </div>
+                <h2>Admin Sign Up</h2>
+                <form id="admin-signup-form">
+                    <div class="textbox">
+                        <input type="text" id="admin-signup-username" name="admin-signup-username" required>
+                        <label for="admin-signup-username">Username</label>
+                    </div>
+                    <div class="textbox">
+                        <input type="password" id="admin-signup-password" name="admin-signup-username" required>
+                        <label for="admin-signup-password">Password</label>
+                    </div>
+                    <button type="submit" class="btn">Sign Up</button>
+                </form>
+                <p class="form-footer">
+                    Already a member? <a href="#" onclick="showTab('admin')" style="color: #3e474a; text-decoration: underline;">Login</a>
+                </p>
+            </div>
+        </div>
+
+        <div class="tab-content" id="sales">
+            <div class="login-box">
+                <div class="head">
+                    <img src="images/tophat-crown.png" alt="tophat-crown" class="tophat-crown">
+                    <img src="images/tophat-brim.png" alt="tophat-brim" class="tophat-brim">
+                    <img src="images/face.png" alt="face" class="face">
+                    <div class="eyes">
+                        <img src="images/eyebrows.png" alt="eyebrows" class="eyebrows">
+                        <img src="images/left-eye.png" alt="left-eye" class="left-eye">
+                        <img src="images/right-eye.png" alt="right-eye" class="right-eye">                        
+                    </div>
+                    <img src="images/mustache.png" alt="mustache" class="mustache">
+                </div>
+                <h2>Sales Login</h2>
+                <form id = "sales-login-form">
+                    <div class="textbox">
+                        <input type="text" id="sales-username" name="sales-username" required>
+                        <label for="sales-username">Username</label>
+                    </div>
+                    <div class="textbox">
+                        <input type="password" id="sales-password" name="sales-password" required>
+                        <label for="sales-password">Password</label>
+                    </div>                    
+                    <button type="submit" class="btn">Login</button>
+                </form>
+                <p class="form-footer">
+                </p>
+            </div>
+        </div>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&family=Russo+One&display=swap');
+  </style> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <link rel="stylesheet" href="admin.css">
+  <link rel="stylesheet" href="homepageAdmin.css">
+  <script src="homepageAdmin.js" defer></script>
+  <script src="session.js" defer></script>
+  <title>ABB Robotics</title>
+  <link rel="icon" href="images/logo.png">
+</head>
+<body>
+  <header class="sticky-header">
+    <div class="logo">
+      <img src="images/logo.png" alt="ABB Robotics Logo" width="75" height="75">
+      <h1>ABB Robotics</h1>
+    </div>
+    <nav class="navbar">
+      <div class="nav-wrapper">
+        <ul class="navigation">
+          <li><a href="homepageAdmin.html">HOME</a></li>
+          <li><a href="customerAdmin.html">CUSTOMERS</a></li>
+          <li><a href="intAdmin.html">INTERACTIONS</a></li>
+          <li><a href="productsAdmin.html">PRODUCTS</a></li>
+          <li><a href="leadAdmin.html">LEADS</a></li>
+          <li><a href="salesAdmin.html">SALES</a></li>
+          <li><a href="accountsAdmin.html">ACCOUNTS</a></li>
+        </ul>
+      </div>
+      <div class="profile-icon">
+        <a href="login.html">
+        <span class="material-symbols-outlined header-icon">account_circle</span>
+        <section id="account" class="icon-dropdown-content">
+          <p id="account-status">You are not signed in</p>
+          <div class="account-buttons">
+            <button id="login-btn" class="account-btn">Log In</button>
+            <button id="signin-btn" class="account-btn">Sign Up</button>
+            <button id="logout-btn" class="account-btn hidden">Log Out</button>
+          </div>
+        </section>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="main">
+    <div class="header-controls">
+      <div class="title">
+        <h1>Dashboard</h1>
+      </div>
+  </div>
+  
+  
+  <div class="dashboard-layout">
+    <div class="insights-section">
+      <div class="insights-row">
+        <div class="insight-card">
+          <div class="insight-content">
+            <span class="material-symbols-outlined icon-circle">analytics</span>
+            <div class="insight-info">
+              <h3>Total Sales</h3>
+              <h1>RM 12,024</h1>
+              <small class="text-muted">Last 24 Hours</small>
+            </div>
+          </div>
+          <div class="progress">
+            <svg>
+              <circle cx='38' cy='38' r='60'></circle>
+            </svg>
+            <div class="number">
+              <p>81%</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="insight-card">
+          <div class="insight-content">
+            <span class="material-symbols-outlined icon-circle">monitoring</span>
+            <div class="insight-info">
+              <h3>Total Expenses</h3>
+              <h1>RM 14,160</h1>
+              <small class="text-muted">Last 24 Hours</small>
+            </div>
+          </div>
+          <div class="progress">
+            <svg>
+              <circle cx='38' cy='38' r='60'></circle>
+            </svg>
+            <div class="number">
+              <p>62%</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="insight-card">
+          <div class="insight-content">
+            <span class="material-symbols-outlined icon-circle">show_chart</span>
+            <div class="insight-info">
+              <h3>Total Profit</h3>
+              <h1>RM 10,864</h1>
+              <small class="text-muted">Last 24 Hours</small>
+            </div>
+          </div>
+          <div class="progress">
+            <svg>
+              <circle cx='38' cy='38' r='60'></circle>
+            </svg>
+            <div class="number">
+              <p>44%</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="charts-layout">
+    <div class="chart-container">
+      <div class="chart-section" style="margin: 0; text-align: center;"> <h2>Total Quota Breakdown by Employee</h2> <canvas id="myPieChart" style="margin: auto;"></canvas> </div>
+    </div>
+    <div class="chart-container">
+      <div class="chart-section" style="margin: 0; text-align: center;"> <h2>Quota Achieved by Each Employee</h2> <canvas id="myBarChart" style="margin: auto; width:100% !important; height:100% !important;""></canvas> </div>
+    </div>
+</body>
+</html>

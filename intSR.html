@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&family=Russo+One&display=swap');
+  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <link rel="stylesheet" href="admin.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="int.js" defer></script>
+  <script src="session.js" defer></script>
+  <title>ABB Robotics</title>
+  <link rel="icon" href="images/logo.png">
+</head>
+<body>
+  <header class="sticky-header">
+    <div class="logo">
+      <img src="images/logo.png" alt="ABB Robotics Logo" width="75" height="75">
+      <h1>ABB Robotics</h1>
+    </div>
+    <nav class="navbar">
+      <div class="nav-wrapper">
+        <ul class="navigation">
+          <li><a href="homepageSR.html">HOME</a></li>
+          <li><a href="customerSR.html">CUSTOMER</a></li>
+          <li><a href="intSR.html">INTERACTIONS</a></li>
+          <li><a href="leadSR.html">LEADS</a></li>
+          <li><a href="productsSR.html">PRODUCTS</a></li>
+          <li><a href="salesSR.html">SALES</a></li>
+        </ul>
+      </div>
+      <div class="profile-icon">
+        <a href="login.html">
+          <span class="material-symbols-outlined header-icon">account_circle</span>
+          <section id="account" class="icon-dropdown-content">
+            <p id="account-status">You are not signed in</p>
+            <div class="account-buttons">
+              <button id="login-btn" class="account-btn">Log In</button>
+              <button id="logout-btn" class="account-btn hidden">Log Out</button>
+            </div>
+          </section>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="header-controls">
+    <div class="title">
+      <h1>Interactions</h1>
+    </div>
+    <div class="search">
+      <form action="#">
+        <input type="text" placeholder="Search..." name="search">
+        <button>
+          <span class="material-symbols-outlined">search</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div class="interaction-form-wrapper">
+    <div class="button-container">
+      <button id="toggleFormBtn" class="toggle-form-btn">Add New Interaction</button>
+    </div>
+    <div id="interactionFormContainer" class="interaction-form hidden">
+      <h2>Add New Interaction</h2>
+      <form id="addInteractionForm">
+        <input type="number" id="interactionId" placeholder="Interaction ID" required>
+        <input type="number" id="leadId" placeholder="Lead ID" required>
+        <input type="number" id="statusId" placeholder="Status ID" required>
+        <input type="text" id="intDesc" placeholder="Description" required>
+        <select id="priority" required>
+          <option value="high">High</option>
+          <option value="medium">Medium</option>
+          <option value="low">Low</option>
+        </select>
+        <select id="contact" required>
+          <option value="email">Email</option>
+          <option value="WhatsApp">WhatsApp</option>
+          <option value="phone">Phone</option>
+          <option value="video call">Video Call</option>
+        </select>
+        <button type="submit">Add Interaction</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="interactions">
+    <table>
+      <thead>
+        <tr>
+          <th>Interaction ID</th>
+          <th>Lead ID</th>
+          <th>Status ID</th>
+          <th>Interaction Description</th>
+          <th>Priority</th>
+          <th>Interaction Date</th>
+          <th>Form of Contact</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+</body>
+</html>

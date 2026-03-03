@@ -1,0 +1,2353 @@
+.main {
+  margin-top: 150px;
+  padding: 20px;
+  color: #ECEFF1;
+}
+.main p, .main ul, .main li {
+  font-family: "Exo", cursive;
+  margin: 10px 0;
+}
+.main ul {
+  padding-left: 20px;
+}
+
+.btn-create {
+    background-color: #6d7a7e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "Exo", cursive;
+    font-weight: bold;
+}
+
+.btn-create:hover {
+    background-color: #3e474a;
+}
+
+.button-container {
+  display: flex;
+  justify-content: flex-end
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.modal-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 800px;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.modal-content h2 {
+    font-family: "Exo", cursive;
+    color: #3e474a;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+.close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #3e474a;
+}
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+.form-column {
+    display: flex;
+    flex-direction: column;
+}
+.textbox {
+    margin-bottom: 15px;
+}
+.textbox.full-width {
+    grid-column: 1 / -1;
+}
+.textbox input, .textbox select, .textbox textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    font-family: "Exo", cursive;
+    font-size: 14px;
+    background-color: #f5f7fa;
+    outline: none;
+}
+.textbox textarea {
+    resize: vertical;
+}
+.textbox label {
+    display: block;
+    font-family: "Exo", cursive;
+    color: #3e474a;
+    margin-bottom: 5px;
+    font-size: 13px;
+}
+.textbox input:focus, .textbox select:focus, .textbox textarea:focus {
+    border-color: #3e474a;
+    background-color: #fff;
+}
+.form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+.btn {
+    background-color: #d1e0e0;
+    color: #3e474a;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "Exo", cursive;
+    font-size: 14px;
+}
+.btn:hover {
+    background-color: #b0c4c4;
+}
+.btn-cancel {
+    background-color: #fff;
+    color: #4c585b;
+    border: 1px solid #4c585b;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "Exo", cursive;
+    font-size: 14px;
+}
+
+
+.sticky-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  display: flex;
+  align-items: center;  
+  justify-content: center; 
+  width: 100%;
+  background-color: #ffffff;
+  padding: 20px;
+  position: relative;
+}
+
+.logo img {
+  position: absolute;
+  left: 20px; 
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: 2.5em;
+  text-align: center;
+  flex-grow: 1;
+  font-family: "Russo One", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: #4c585b;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #3e474a;
+  padding: 0;
+  flex-wrap: nowrap; /* Prevents wrapping of profile-icon */
+}
+
+.nav-wrapper {
+  display: flex;
+  justify-content: center;
+  flex-grow: 1;
+}
+
+.navbar ul {
+  background-color: #3e474a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar a {
+  color: #ECEFF1;
+  text-decoration: none;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Exo", cursive;
+  font-weight: bold;
+  font-style: normal;
+}
+
+.navbar a:hover {
+  background-color: #8ba0a5;
+}
+
+.navbar li {
+  display: inline-block;
+  text-align: center;
+}
+
+.navigation {
+  justify-content: center !important;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.profile-icon {
+margin-left: auto; 
+position: relative;
+width: auto; 
+flex-shrink: 0; 
+}
+
+.header-icon {
+display: flex;
+align-items: center;  
+justify-content: center; 
+width: 100%;
+position: relative;
+font-size: 34px !important;
+color: #ECEFF1; 
+cursor: pointer;
+transition: color 0.3s ease;
+}
+
+.header-icon:hover {
+background: #8ba0a5;
+color: white
+}
+
+.icon-dropdown-content {
+display: none;
+position: absolute;
+right: 0;
+top: 100%;
+min-width: 260px;
+min-height: 125px;
+background-color:#ffffff;
+box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+padding: 12px 16px;
+z-index: 1;
+color: black;
+font-size: 16px;
+border-radius: 10px;
+text-align: center;
+}
+
+.profile-icon:hover .icon-dropdown-content {
+display: block;
+}
+
+#account p {
+color: black;
+font-weight: 400;
+font-size: 16px;
+line-height: initial;
+margin: 1em;
+white-space: nowrap; 
+font-family: "Exo", cursive;
+}
+
+#account button {
+border: 1px solid #4c585b;
+border-radius: 80px;
+background-color: #ECEFF1;
+padding: 10px;
+margin: 5px;
+font-family: "Exo", cursive;
+font-weight: 600;
+color: #4c585b;
+cursor: pointer;
+flex: 1;
+min-width: 100px; 
+}
+
+#account button.hidden {
+display: none; /* Hide buttons without affecting layout */
+}
+
+#account button:hover {
+background-color: #f9f9f9;
+border: 1px solid #8ba0a5;
+}
+
+.hidden {
+display: none;
+}  
+
+.header-controls {
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 0 20px;
+margin-top: 20px; 
+}
+
+.search form {
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+.search input[type="text"], 
+.search button {
+height: 40px;
+box-sizing: border-box;
+border: none;
+border-radius: 4px;
+}
+
+.search input[type="text"] {
+padding: 0 12px;
+font-size: 17px;
+font-family: "Exo", cursive;
+font-weight: bold;
+}
+
+.search button {
+width: 40px;
+background: #6d7a7e;
+color: #5b6669;
+cursor: pointer;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.search button i {
+font-size: 18px;
+}
+
+.search button:hover {
+background: #8ba0a5;
+color: white;
+}
+
+body {
+background-color: #4c585b;
+place-content: center;
+font-family: system-ui;
+font-size: 1.125rem;
+margin-top: 150px; /* <-- Adjust this value */
+}
+
+.material-symbols-outlined {
+color: #ECEFF1;
+display: flex;
+align-items: center;
+font-size: 34px !important;
+}
+
+.main {
+  margin-top: 2px;
+  padding: 20px;
+  position: relative;
+}
+
+.main h1 {
+  font-family: "Exo", cursive;
+  font-weight: bold;
+  color: #ECEFF1;
+}
+
+.account-details-layout {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.account-details-sidebar {
+  flex: 1;
+  max-width: 300px;
+  background-color: #ECEFF1;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.profile-image-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.profile-image-container img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #d1d5db;
+}
+
+.account-details-sidebar h2 {
+  font-family: "Exo", cursive;
+  color: #3e474a;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.detail-item {
+  margin-bottom: 15px;
+}
+
+.detail-item label {
+  display: block;
+  font-family: "Exo", cursive;
+  color: #3e474a;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.detail-item p {
+  font-family: "Exo", cursive;
+  color: #3e474a;
+  font-size: 14px;
+  margin: 0;
+}
+
+.activity-timeline {
+  flex: 3;
+  background-color: #ECEFF1;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.activity-timeline h2 {
+  font-family: "Exo", cursive;
+  color: #3e474a;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.timeline-entry {
+  display: flex;
+  border-bottom: 1px solid #d1d5db;
+  padding: 15px 0;
+}
+
+.timeline-date {
+  flex: 1;
+  font-family: "Exo", cursive;
+  color: #3e474a;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.timeline-content {
+  flex: 3;
+  font-family: "Exo", cursive;
+  color: #3e474a;
+  font-size: 14px;
+}
+
+.timeline-content p {
+  margin: 0 0 5px 0;
+}
+
+.timeline-content .text-muted {
+  color: #8ba0a5;
+  font-size: 12px;
+}
+
+.title {
+margin-top: 2px;
+padding: 20px;
+position: relative;
+}
+
+.title h1, .title p {
+font-family: "Exo", cursive;
+font-weight: bold;
+color: #ECEFF1;
+}
+
+.info {
+align-items: center;
+background: #ffffff;
+padding: 10px; 
+border-radius: 1rem;
+width: auto;
+height: absolute;
+max-width: fit-content;
+margin: 0 auto;
+}
+
+.info table {
+font-family: "Exo", cursive;
+font-weight: bold;
+color: #3e474a;
+margin: 0 auto;
+width: 100%;
+}
+
+.info th, .info td {
+padding: 12px;
+text-align: center;
+border-bottom: 1px solid #ddd;
+font-family: "Exo", cursive;
+font-weight: bold;
+color: #3e474a;
+}
+
+.info th {
+background-color: #f8f8f8;
+}
+
+.info a {
+color: #4c585b;
+text-decoration: none;
+}
+
+.tag {
+padding: 4px 8px;
+border-radius: 6px;
+font-size: 16px;
+display: inline-block;
+}
+
+.attention {
+background-color: #dbe9f9;
+color: #1b4d6b;
+}
+
+.dashboard-layout {
+display: flex;
+gap: 2rem;
+padding: 0 1rem 1rem 1rem;
+}
+
+/* Insights Section Styles */
+.insights-section {
+flex: 3;
+min-width: 280px;
+}
+
+.insights-row {
+display: flex;
+gap: 1.5rem;
+flex-wrap: wrap;
+}
+
+.insight-card {
+flex: 1;
+min-width: 220px;
+background: white;
+border-radius: 1rem;
+padding: 1.25rem;
+display: flex;
+justify-content: space-between;
+align-items: center;
+box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.insight-content {
+display: flex;
+flex-direction: column;
+gap: 0.5rem;
+}
+
+.icon-circle {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+width: 50px;
+height: 50px;
+border-radius: 50%;
+background-color: #3e474a;
+color: #ECEFF1;
+font-size: 25px !important;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+padding: 0.5rem;
+margin-bottom: 0.5rem;
+}
+
+.insight-info h3 {
+font-family: "Exo", cursive;
+font-weight: bold;
+color: #3e474a;
+font-size: 1rem;
+margin: 0;
+}
+
+.insight-info h1 {
+font-family: "Exo", cursive;
+font-weight: bold;
+color: #3e474a;
+font-size: 1.5rem;
+margin: 0.3rem 0;
+}
+
+.insight-info small {
+font-family: "Exo", cursive;
+color: #888;
+font-size: 0.75rem;
+}
+
+.progress {
+position: relative;
+width: 85px;
+height: 85px;
+}
+
+.progress svg {
+width: 85px;
+height: 85px;
+transform: rotate(-90deg);
+}
+
+.progress svg circle {
+fill: none;
+stroke: #3e474a;
+stroke-width: 10;
+stroke-linecap: round;
+cx: 42.5;
+cy: 42.5;
+r: 36;
+stroke-dasharray: 226;
+stroke-dashoffset: var(--offset, 45);
+}
+
+.progress .number {
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+}
+
+.progress .number p {
+color: #3e474a;
+font-family: "Exo", sans-serif;
+font-weight: bold;
+font-size: 1.2rem;
+margin: 0;
+}
+
+/* Updates Section Styles */
+.updates-section {
+flex: 1;
+min-width: 250px;
+max-width: 320px;
+}
+
+.updates-section h3 {
+color: #ECEFF1;
+padding-bottom: 10px;
+font-family: "Exo", cursive;
+font-weight: bold;
+}
+
+.recent-updates {
+background: white;
+border-radius: 1rem;
+padding: 1.25rem;
+box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.update-card {
+display: flex;
+align-items: center;
+padding: 0.75rem 0;
+gap: 1rem;
+border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.update-card:last-child {
+border-bottom: none;
+padding-bottom: 0;
+}
+
+.profile-photo {
+width: 60px;
+height: 60px;
+border-radius: 50%;
+object-fit: cover;
+aspect-ratio: 1 / 1; 
+}
+
+.message p {
+margin: 0;
+font-size: 0.9rem;
+color: #333;
+font-family: "Exo", cursive;
+}
+
+.message b {
+color: #3e474a;
+font-weight: bold;
+}
+
+.text-muted {
+color: #888;
+font-size: 0.75rem;
+display: block;
+margin-top: 0.25rem;
+}
+
+.right-column {
+flex: 1;
+min-width: 250px;
+max-width: 320px;
+display: flex;
+flex-direction: column;
+gap: 2rem;
+}
+
+.sales {
+background: white;
+border-radius: 1rem;
+padding: 1.25rem;
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.sales-analytics h2 {
+font-family: "Exo", cursive;
+font-weight: bold;
+color: #ECEFF1;
+margin-bottom: 1rem;
+font-size: 1.3rem;
+}
+
+.sales .item {
+display: flex;
+align-items: center;
+padding: 0.75rem 0;
+gap: 1rem;
+border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+justify-content: space-between; 
+}
+
+.sales .item:last-child {
+border-bottom: none;
+padding-bottom: 0;
+}
+
+.sales .item .icon {
+width: 60px;
+height: 60px;
+border-radius: 50%;
+background-color: #3e474a;
+display: flex;
+align-items: center;
+justify-content: center;
+color: white;
+aspect-ratio: 1 / 1;  
+min-width: 60px;      
+min-height: 60px;     
+overflow: hidden;     
+}
+
+.sales .item .icon .material-symbols-outlined {
+font-size: 28px !important;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.sales .right {
+display: flex;
+align-items: center;
+justify-content: flex-end; 
+flex: 1; 
+gap: 1rem;
+}
+
+.sales .right .info {
+flex-grow: 1;
+}
+
+.sales .right h3 {
+margin: 0;
+font-size: 0.95rem;
+color: #3e474a;
+font-family: "Exo", cursive;
+}
+
+.sales .right .text-muted {
+color: #888;
+font-size: 0.75rem;
+margin-top: 0.25rem;
+font-family: "Exo", cursive;
+}
+
+.sales .right h5 {
+margin: 0;
+font-size: 0.85rem;
+}
+
+/*intSR.html*/
+.interactions{
+align-items: center;
+background: #ffffff;
+padding: 10px; 
+border-radius: 1rem;
+width: auto;
+height: absolute;
+max-width: 95%;
+margin: 0 auto;
+}
+
+.interactions table {
+font-family: "Exo", cursive;
+text-align: center;
+font-weight: bold;
+color: #3e474a;
+margin: 0 auto;
+width: 100%;
+}
+
+.interactions th, .info td {
+padding: 12px;
+text-align: center;
+border-bottom: 1px solid #ddd;
+font-family: "Exo", cursive;
+font-weight: bold;
+color: #3e474a;
+}
+
+.interactions th {
+background-color: #f8f8f8;
+}
+
+.interactions a {
+color: #4c585b;
+text-decoration: none;
+}
+
+/* General page spacing */
+.interaction-form-wrapper {
+margin: 20px 0;
+}
+
+/* Toggle Button Styling */
+.toggle-form-btn {
+background-color: #6d7a7e;
+color: white;
+font-family: "Exo", sans-serif;
+font-weight: bold;
+font-size: 16px;
+padding: 10px 20px;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+margin-bottom: 10px;
+display: inline-flex;
+align-items: center;
+gap: 8px;
+}
+
+.button-container {
+display: flex;
+justify-content: flex-end;
+margin-bottom: 2%;
+margin-right: 2%;
+}
+
+.toggle-form-btn:hover {
+background-color:#6d7a7e;
+}
+
+/* Form Container */
+.interaction-form {
+background-color: #ffffff;
+padding: 20px;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+max-width: 100%;
+margin-top: 10px;
+margin-right: 10%;
+margin-left: 10%;
+}
+
+.interaction-form h2 {
+color:#3e474a;
+}
+
+/* General page spacing */
+.interaction-form-wrapper {
+margin: 20px 0;
+}
+
+.customer-form-wrapper {
+margin: 20px 0;
+}
+
+/* Toggle Button Styling */
+.toggle-form-btn {
+background-color: #6d7a7e;
+color: white;
+font-family: "Exo", sans-serif;
+font-weight: bold;
+font-size: 16px;
+padding: 10px 20px;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+margin-bottom: 10px;
+display: inline-flex;
+align-items: center;
+gap: 8px;
+}
+
+.button-container {
+display: flex;
+justify-content: flex-end;
+margin-bottom: 2%;
+margin-right: 2%;
+}
+
+.toggle-form-btn:hover {
+background-color:#6d7a7e;
+}
+
+/* Form Container */
+.interaction-form {
+background-color: #ffffff;
+padding: 20px;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+max-width: 100%;
+margin-top: 10px;
+margin-right: 10%;
+margin-left: 10%;
+}
+
+.interaction-form h2 {
+color:#3e474a;
+}
+
+/* Hide class */
+.hidden {
+display: none;
+}
+
+/* Form Fields */
+#addInteractionForm {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+gap: 15px;
+align-items: center;
+margin-top: 10px;
+}
+
+#addInteractionForm input,
+#addInteractionForm select,
+#addInteractionForm button {
+font-family: "Exo", sans-serif;
+font-size: 14px;
+padding: 8px 10px;
+border: 1px solid #ccc;
+border-radius: 8px;
+}
+
+#addInteractionForm button[type="submit"] {
+background-color: #4c585b;
+color: white;
+border: none;
+font-weight: bold;
+cursor: pointer;
+}
+
+#addInteractionForm button[type="submit"]:hover {
+background-color: #6d7a7e;
+}
+
+.interactions table button {
+padding: 5px 10px;
+background-color: #6d7a7e;
+color: white;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+font-family: "Exo", sans-serif;
+font-size: 14px;
+font-weight: bold;
+}
+
+.interactions table button:hover {
+background-color: #8ba0a5;
+}
+
+.interactions th:last-child {
+text-align: center;
+}
+
+.interactions td:last-child {
+text-align: center;
+}
+
+/*customerSR.html*/
+.customers{
+align-items: center;
+background: #ffffff;
+padding: 10px; 
+border-radius: 1rem;
+width: auto;
+height: absolute;
+max-width: 95%;
+margin: 0 auto;
+}
+
+.customers table {
+font-family: "Exo", cursive;
+text-align: center;
+font-weight: bold;
+color: #3e474a;
+margin: 0 auto;
+width: 100%;
+}
+
+.customers th, .info td {
+padding: 12px;
+text-align: center;
+border-bottom: 1px solid #ddd;
+font-family: "Exo", cursive;
+font-weight: bold;
+color: #3e474a;
+}
+
+.customers th {
+background-color: #f8f8f8;
+}
+
+.customers a {
+color: #4c585b;
+text-decoration: none;
+}
+
+/* Form Container */
+.customer-form {
+background-color: #ffffff;
+padding: 20px;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+max-width: 100%;
+margin-top: 10px;
+margin-right: 10%;
+margin-left: 10%;
+}
+
+.customer-form h2 {
+color:#3e474a;
+}
+
+/* Form Fields */
+#addCustomerForm {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+gap: 15px;
+align-items: center;
+margin-top: 10px;
+}
+
+#addCustomerForm input,
+#addCustomerForm select,
+#addCustomerForm button {
+font-family: "Exo", sans-serif;
+font-size: 14px;
+padding: 8px 10px;
+border: 1px solid #ccc;
+border-radius: 8px;
+}
+
+#addCustomerForm button[type="submit"] {
+background-color: #4c585b;
+color: white;
+border: none;
+font-weight: bold;
+cursor: pointer;
+}
+
+#addCustomerForm button[type="submit"]:hover {
+background-color: #6d7a7e;
+}
+
+.customers table button {
+padding: 5px 10px;
+background-color: #6d7a7e;
+color: white;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+font-family: "Exo", sans-serif;
+font-size: 14px;
+font-weight: bold;
+}
+
+.customers table button:hover {
+background-color: #8ba0a5;
+}
+
+.customers th:last-child {
+text-align: center;
+}
+
+.customers td:last-child {
+text-align: center;
+}
+
+/*leadSR.html*/
+.customers{
+align-items: center;
+background: #ffffff;
+padding: 10px; 
+border-radius: 1rem;
+width: auto;
+height: absolute;
+max-width: 95%;
+margin: 0 auto;
+}
+
+.customers table {
+font-family: "Exo", cursive;
+text-align: center;
+font-weight: bold;
+color: #3e474a;
+margin: 0 auto;
+width: 100%;
+}
+
+.customers th, .info td {
+padding: 12px;
+text-align: center;
+border-bottom: 1px solid #ddd;
+font-family: "Exo", cursive;
+font-weight: bold;
+color: #3e474a;
+}
+
+.customers th {
+background-color: #f8f8f8;
+}
+
+.customers a {
+color: #4c585b;
+text-decoration: none;
+}
+
+/* Form Container */
+.customer-form {
+background-color: #ffffff;
+padding: 20px;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+max-width: 100%;
+margin-top: 10px;
+margin-right: 10%;
+margin-left: 10%;
+}
+
+.customer-form h2 {
+color:#3e474a;
+}
+
+/* Form Fields */
+#addCustomerForm {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+gap: 15px;
+align-items: center;
+margin-top: 10px;
+}
+
+#addCustomerForm input,
+#addCustomerForm select,
+#addCustomerForm button {
+font-family: "Exo", sans-serif;
+font-size: 14px;
+padding: 8px 10px;
+border: 1px solid #ccc;
+border-radius: 8px;
+}
+
+#addCustomerForm button[type="submit"] {
+background-color: #4c585b;
+color: white;
+border: none;
+font-weight: bold;
+cursor: pointer;
+}
+
+#addCustomerForm button[type="submit"]:hover {
+background-color: #6d7a7e;
+}
+
+.customers table button {
+padding: 5px 10px;
+background-color: #6d7a7e;
+color: white;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+font-family: "Exo", sans-serif;
+font-size: 14px;
+font-weight: bold;
+}
+
+.customers table button:hover {
+background-color: #8ba0a5;
+}
+
+.customers th:last-child {
+text-align: center;
+}
+
+.customers td:last-child {
+text-align: center;
+}
+
+/*leadSR.html*/
+.leads {
+align-items: center;
+background: #ffffff;
+padding: 10px;
+border-radius: 1rem;
+width: auto;
+height: absolute;
+max-width: 95%;
+margin: 0 auto;
+margin-top: 20px; 
+}
+
+.leads table {
+font-family: "Exo", cursive;
+text-align: center;
+font-weight: bold;
+color: #3e474a;
+margin: 0 auto;
+width: 100%;
+}
+
+.leads th, .leads td {
+padding: 12px;
+text-align: center;
+border: none;
+font-family: "Exo", cursive;
+font-weight: bold;
+color: #3e474a;
+}
+
+.leads th {
+background-color: #f8f8f8;
+}
+
+.leads a {
+color: #4c585b;
+text-decoration: none;
+}
+
+/* Form Container */
+.lead-form-wrapper {
+margin: 20px 0; 
+}
+
+.lead-form {
+background-color: #ffffff;
+padding: 20px;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+max-width: 100%;
+margin-top: 10px;
+margin-right: 10%;
+margin-left: 10%;
+}
+
+.lead-form h2 {
+color: #3e474a;
+}
+
+/* Form Fields */
+#addLeadForm {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+gap: 15px;
+align-items: center;
+margin-top: 10px;
+}
+
+#addLeadForm input,
+#addLeadForm select,
+#addLeadForm button {
+font-family: "Exo", sans-serif;
+font-size: 14px;
+padding: 8px 10px;
+border: 1px solid #ccc;
+border-radius: 8px;
+}
+
+#addLeadForm button[type="submit"] {
+background-color: #4c585b;
+color: white;
+border: none;
+font-weight: bold;
+cursor: pointer;
+}
+
+#addLeadForm button[type="submit"]:hover {
+background-color: #6d7a7e;
+}
+
+.leads table button {
+padding: 5px 10px;
+background-color: #6d7a7e;
+color: white;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+font-family: "Exo", sans-serif;
+font-size: 14px;
+font-weight: bold;
+}
+
+.leads table button:hover {
+background-color: #8ba0a5;
+}
+
+.leads th:last-child {
+text-align: center;
+}
+
+.leads td:last-child {
+text-align: center;
+}
+
+/*salesSR.html*/
+.sales {
+align-items: center;
+background: #ffffff;
+padding: 10px;
+border-radius: 1rem;
+width: auto;
+height: absolute;
+max-width: 95%;
+margin: 0 auto; 
+}
+
+.sales table {
+font-family: "Exo", cursive;
+text-align: center;
+font-weight: bold;
+color: #3e474a;
+margin: 0 auto;
+width: 100%;
+}
+
+.sales th, .sales td {
+padding: 12px;
+text-align: center;
+border-bottom: 1px solid #ddd;
+font-family: "Exo", cursive;
+font-weight: bold;
+color: #3e474a;
+}
+
+.sales th {
+background-color: #f8f8f8;
+}
+
+.sales a {
+color: #4c585b;
+text-decoration: none;
+}
+
+/* Form Container */
+.salesFormContainer {
+background-color: #ffffff;
+padding: 20px;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+max-width: 100%;
+margin-top: 10px;
+margin-right: 10%;
+margin-left: 10%;
+}
+
+.salesFormContainer h2 {
+color: #3e474a;
+}
+
+/* Form Fields */
+#addSalesForm {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+gap: 15px;
+align-items: center;
+margin-top: 10px;
+}
+
+#addSalesForm input,
+#addSalesForm select,
+#addSalesForm button {
+font-family: "Exo", sans-serif;
+font-size: 14px;
+padding: 8px 10px;
+border: 1px solid #ccc;
+border-radius: 8px;
+}
+
+#addSalesForm button[type="submit"] {
+background-color: #4c585b;
+color: white;
+border: none;
+font-weight: bold;
+cursor: pointer;
+}
+
+#addSalesForm button[type="submit"]:hover {
+background-color: #6d7a7e;
+}
+
+.sales table button {
+padding: 5px 10px;
+background-color: #6d7a7e;
+color: white;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+font-family: "Exo", sans-serif;
+font-size: 14px;
+font-weight: bold;
+}
+
+.sales table button:hover {
+background-color: #8ba0a5;
+}
+
+.sales th:last-child {
+text-align: center;
+}
+
+.sales td:last-child {
+text-align: center;
+}
+
+.action-buttons button {
+margin-right: 5px;
+}
+
+td[contenteditable="true"] {
+border: 1px dashed #ccc;
+background-color: #f9f9f9;
+padding: 7px;
+}
+
+/* Accounts Table */
+.accounts-table {
+width: 100%;
+margin: auto;
+padding: auto;
+box-sizing: border-box;
+visibility: visible !important;
+overflow: hidden;
+border-radius: 10px;
+background-color: #ffffff;
+}
+
+.accounts-table h2 {
+font-family: "Exo", cursive;
+color: #3e474a;
+margin-bottom: 15px;
+font-size: 1.5rem;
+}
+
+.accounts-table table {
+width: 100%;
+display: table !important;
+border-collapse: collapse;
+background-color: transparent;
+min-height: 50px;
+visibility: visible !important;
+opacity: 1 !important;
+}
+
+.accounts-table thead,
+.accounts-table tbody {
+display: table-row-group !important;
+visibility: visible !important;
+}
+
+.accounts-table tr {
+display: table-row !important;
+visibility: visible !important;
+cursor: pointer; /* Ensure rows are clickable */
+}
+
+.accounts-table tbody tr:hover {
+background-color: #ffffff; /* Hover effect */
+}
+
+.accounts-table th,
+.accounts-table td {
+display: table-cell !important;
+padding: 10px;
+text-align: center;
+vertical-align: middle;
+font-family: "Exo", cursive;
+font-size: 14px;
+color: #3e474a;
+visibility: visible !important;
+opacity: 1 !important;
+}
+
+.accounts-table th {
+font-weight: 600;
+white-space: nowrap;
+}
+
+.accounts-table td {
+white-space: nowrap;
+overflow: hidden;
+text-overflow: ellipsis;
+}
+
+.accounts-table th:nth-child(1),
+.accounts-table td:nth-child(1) { width: 25%; } /* Username */
+.accounts-table th:nth-child(2),
+.accounts-table td:nth-child(2) { width: 25%; } /* Email */
+.accounts-table th:nth-child(3),
+.accounts-table td:nth-child(3) { width: 25%; } /* Role */
+.accounts-table th:nth-child(4),
+.accounts-table td:nth-child(4) { width: 25%; } /* Created Date */
+
+/* Account Details Layout (accountDetails.html) */
+.account-details-layout {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.account-details-sidebar {
+  flex: 1;
+  max-width: 300px;
+  background-color: #ECEFF1;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.account-details-sidebar h2 {
+  font-family: "Exo", cursive;
+  color: #3e474a;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.detail-item {
+  margin-bottom: 15px;
+}
+
+.detail-item label {
+  display: block;
+  font-family: "Exo", cursive;
+  color: #3e474a;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.detail-item p {
+  font-family: "Exo", cursive;
+  color: #3e474a;
+  font-size: 14px;
+  margin: 0;
+}
+
+.activity-timeline {
+  flex: 3;
+  background-color: #ECEFF1;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.activity-timeline h2 {
+  font-family: "Exo", cursive;
+  color: #3e474a;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.timeline-entry {
+  display: flex;
+  border-bottom: 1px solid #d1d5db;
+  padding: 15px 0;
+}
+
+.timeline-date {
+  flex: 1;
+  font-family: "Exo", cursive;
+  color: #3e474a;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.timeline-content {
+  flex: 3;
+  font-family: "Exo", cursive;
+  color: #3e474a;
+  font-size: 14px;
+}
+
+.timeline-content p {
+  margin: 0 0 5px 0;
+}
+
+.timeline-content .text-muted {
+  color: #8ba0a5;
+  font-size: 12px;
+}
+
+
+/* Responsive Styles */
+@media (max-width: 600px) {
+  .navbar {
+    padding: 0 10px;
+    flex-wrap: wrap;
+  }
+
+  .nav-wrapper {
+    flex-grow: 1;
+    justify-content: flex-start;
+  }
+
+  .navbar ul {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
+  .navbar a {
+    padding: 8px 10px;
+  }
+
+  .profile-icon {
+    right: 10px;
+    padding: 8px 0;
+  }
+
+  .header-icon {
+    font-size: 28px !important;
+    padding: 8px 10px;
+  }
+
+  .icon-dropdown-content {
+    width: 220px;
+    right: -10px;
+  }
+
+  #account p {
+    font-size: 14px;
+  }
+
+  .account-buttons {
+    gap: 8px;
+  }
+
+  #account button {
+    min-width: 90px;
+    padding: 6px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 1100px) {
+.dashboard-layout {
+    flex-direction: column;
+}
+
+.updates-section {
+    max-width: 100%;
+}
+
+.insight-card {
+    flex: 1 1 calc(50% - 1.5rem);
+}
+}
+
+@media (max-width: 600px) {
+.insights-row {
+    flex-direction: column;
+}
+
+.insight-card {
+    width: 100%;
+}
+}
+
+@media screen and (max-width: 600px) {
+.search {
+    justify-content: flex-start;
+    width: 100%;
+    margin-top: 10px;
+    padding-left: 10px;
+}
+
+.search input[type="text"] {
+    margin-right: 10px;
+    width: auto;
+}
+
+.search button {
+    padding: 4px 8px;
+}
+
+.search button i {
+    font-size: 14px;
+}
+}
+
+@media (max-width: 600px) {
+.profile-icon {
+  top: 15px;
+  right: 15px;
+}
+
+.header-icon {
+  font-size: 28px !important;
+}
+
+.icon-dropdown-content {
+  min-width: 220px;
+  right: -10px;
+}
+
+#account button {
+  width: 80px;
+  padding: 8px;
+  font-size: 14px;
+}
+}
+
+@media (hover: none) {
+.header-icon:active {
+  color: #8ba0a5;
+}
+
+#account button:active {
+  background-color: #f9f9f9;
+  border: 1px solid #8ba0a5;
+}
+}
+
+/* Responsive Styles for Accounts Table */
+@media (max-width: 768px) {
+.accounts-table {
+  width: 98%;
+}
+
+.accounts-table th,
+.accounts-table td {
+  font-size: 13px;
+  padding: 8px;
+}
+}
+
+/* Touch Devices */
+@media (hover: none) {
+.accounts-table tbody tr:active {
+  background-color: #ffffff;
+}
+}
+
+@media (max-width: 768px) {
+.account-details-layout {
+    flex-direction: column;
+    padding: 0 10px;
+    gap: 10px;
+}
+  
+.account-details-sidebar {
+    max-width: 100%;
+}
+  
+.profile-image-container img {
+    width: 60px;
+    height: 60px;  
+}
+  
+.timeline-entry {
+    flex-direction: column;
+    gap: 10px;
+}
+  
+.timeline-date {
+    font-size: 13px;
+}
+  
+.timeline-content {
+    font-size: 13px;
+  }
+};
+
+/* Product Listing Table Styles */
+.info {
+    width: 98%;
+    margin: 0 auto;
+    padding: 0 5px;
+    box-sizing: border-box;
+    visibility: visible !important;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: #ECEFF1; 
+}
+
+.info table {
+    width: 100%;
+    display: table !important;
+    border-collapse: collapse;
+    background-color: transparent;
+    color: #ECEFF1;
+    min-height: 50px; /* Ensure table has enough height to display rows */
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.info table thead, .info table tbody {
+    display: table-row-group !important;
+    visibility: visible !important;
+}
+
+.info table tr {
+    display: table-row !important;
+    visibility: visible !important;
+}
+
+.info table th, .info table td {
+    display: table-cell !important;
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+    font-family: "Exo", cursive;
+    font-size: 14px;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.info table th {
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.info table td {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+  
+.info tr:nth-child(even) {
+    background-color: #5a6a6e;
+}
+
+  .info table img {
+    object-fit: cover;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+}
+  
+  .right-column {
+    flex: 1;
+    max-width: 300px;
+  }
+  
+  .updates-section {
+    background-color: #3e474a;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  }
+  
+  .updates-section h3 {
+    color: #ECEFF1;
+    font-family: "Exo", cursive;
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+  
+  .recent-updates {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .update-card {
+    background-color: #4c585b;
+    border-radius: 5px;
+    padding: 10px;
+  }
+  
+  .message p {
+    color: #ECEFF1;
+    font-family: "Exo", cursive;
+    font-size: 14px;
+    margin-bottom: 5px;
+  }
+  
+  .message p b {
+    font-weight: bold;
+  }
+  
+  .message .text-muted {
+    font-size: 12px;
+  }
+  
+  /* Accounts Section (accountsAdmin.html) - Modified to match interactions table design */
+.accounts-section {
+  align-items: center;
+  background: #ffffff;
+  font-style: 'Exo', sans-serif;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 1rem;
+  width: auto;
+  /* height: absolute; /* This property is not valid CSS, removed */
+  max-width: 95%;
+  margin: 0 auto; /* Changed from 20px auto to 0 auto */
+}
+/* Removed .accounts-section h2 as there is no equivalent in the provided .interactions CSS for the table styling */
+
+.accounts-table table {
+  font-family: "Exo", cursive;
+  text-align: center;
+  font-weight: bold;
+  color: #3e474a;
+  margin: 0 auto;
+  width: 100%;
+  /* Removed border-collapse: collapse; to match interactions table default */
+}
+
+.accounts-table th, .accounts-table td { /* Applied styles from .interactions th, .info td */
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd; /* Changed from 1px solid #ffffff */
+  font-family: "Exo", cursive;
+  font-weight: bold;
+  color: #3e474a;
+}
+
+.accounts-table th { /* Applied styles from .interactions th */
+  background-color: #f8f8f8;
+  /* Kept font-weight: bold; though it's also in the combined rule */
+}
+
+.accounts-table a { /* Applied styles from .interactions a */
+  color: #4c585b;
+  text-decoration: none;
+}
+
+.accounts-table button { /* Applied styles from .interactions table button */
+  padding: 5px 10px;
+  background-color: #6d7a7e;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: "Exo", sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.accounts-table button:hover { /* Applied styles from .interactions table button:hover */
+  background-color: #8ba0a5; /* Changed to match the hover color in interactions table button */
+}
+
+/* Added styles for last-child th and td based on interactions */
+.accounts-table th:last-child {
+  text-align: center;
+}
+
+.accounts-table td:last-child {
+  text-align: center;
+}
+
+/* Note: The CSS for forms and buttons outside the table from the interactions code was not included as it seems specific to a form section, not the table design itself. */
+  
+  .accounts-table button:hover {
+    background-color: #8ba0a5;
+  }
+  
+  .accounts-table th:last-child,
+  .accounts-table td:last-child {
+    text-align: center;
+  }
+  
+  td[contenteditable="true"] {
+    border: 1px dashed #ffffff;
+    background-color: #f9f9f9;
+    padding: 7px;
+  }
+  
+  
+  .create-account-form {
+    margin-bottom: 40px;
+  }
+  
+  .create-account-form h2 {
+    font-family: "Exo", cursive;
+    color: #3e474a;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+  }
+  
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 15px;
+  }
+  
+  .form-column {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .textbox {
+    margin-bottom: 15px;
+  }
+  
+  .textbox input,
+  .textbox select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    font-family: "Exo", cursive;
+    font-size: 14px;
+    background-color: #f5f7fa;
+    outline: none;
+  }
+  
+  .textbox select {
+    appearance: none;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"><path fill="%233e474a" d="M7 10l5 5 5-5z"/></svg>') no-repeat right 10px center;
+    background-size: 12px;
+  }
+  
+  .textbox label {
+    display: block;
+    font-family: "Exo", cursive;
+    color: #3e474a;
+    margin-bottom: 5px;
+    font-size: 13px;
+  }
+  
+  .textbox input:focus,
+  .textbox select:focus {
+    border-color: #3e474a;
+    background-color: #fff;
+  }
+  
+  .form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+  }
+  
+  .btn {
+    background-color: #d1e0e0;
+    color: #3e474a;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "Exo", cursive;
+    font-size: 14px;
+  }
+  
+  .btn:hover {
+    background-color: #b0c4c4;
+  }
+  
+  .btn-cancel {
+    background-color: #fff;
+    color: #4c585b;
+    border: 1px solid #4c585b;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "Exo", cursive;
+    font-size: 14px;
+  }
+  
+  .btn-cancel:hover {
+    background-color: #e1edf0;
+  }
+  
+  .accounts-table {
+    width: 98%;
+    margin: 0 auto;
+    padding: 0 5px;
+    box-sizing: border-box;
+    visibility: visible !important;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: #ECEFF1;
+  }
+  
+  .accounts-table h2 {
+    font-family: "Exo", cursive;
+    color: #3e474a;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+  }
+  
+  .accounts-table table {
+    width: 100%;
+    display: table !important;
+    border-collapse: collapse;
+    background-color: transparent;
+    min-height: 50px;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+  
+  .accounts-table thead,
+  .accounts-table tbody {
+    display: table-row-group !important;
+    visibility: visible !important;
+  }
+  
+  .accounts-table tr {
+    display: table-row !important;
+    visibility: visible !important;
+  }
+  
+  .accounts-table th,
+  .accounts-table td {
+    display: table-cell !important;
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+    font-family: "Exo", cursive;
+    font-size: 14px;
+    color: #3e474a;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+  
+  .accounts-table th {
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  
+  .accounts-table td {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .accounts-table th:nth-child(1),
+  .accounts-table td:nth-child(1) { width: 25%; } /* Username */
+  .accounts-table th:nth-child(2),
+  .accounts-table td:nth-child(2) { width: 25%; } /* Email */
+  .accounts-table th:nth-child(3),
+  .accounts-table td:nth-child(3) { width: 25%; } /* Role */
+  .accounts-table th:nth-child(4),
+  .accounts-table td:nth-child(4) { width: 25%; } /* Created Date */
+  
+  /* Responsive Styles */
+  @media (max-width: 768px) {
+    .form-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .textbox input,
+    .textbox select {
+      font-size: 13px;
+      padding: 6px;
+    }
+  
+    .textbox label {
+      font-size: 12px;
+    }
+  
+    .accounts-table {
+      width: 98%;
+    }
+  
+    .accounts-table th,
+    .accounts-table td {
+      font-size: 13px;
+      padding: 8px;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .navbar {
+      padding: 0 10px;
+      flex-wrap: wrap;
+    }
+  
+    .nav-wrapper {
+      flex-grow: 1;
+      justify-content: flex-start;
+    }
+  
+    .navbar ul {
+      flex-wrap: wrap;
+      justify-content: flex-start;
+    }
+  
+    .navbar a {
+      padding: 8px 10px;
+    }
+  
+    .profile-icon {
+      right: 10px;
+      padding: 8px 0;
+    }
+  
+    .header-icon {
+      font-size: 28px !important;
+      padding: 8px 10px;
+    }
+  
+    .icon-dropdown-content {
+      width: 220px;
+      right: -10px;
+    }
+  
+    #account p {
+      font-size: 14px;
+    }
+  
+    .account-buttons {
+      gap: 8px;
+    }
+  
+    #account button {
+      min-width: 90px;
+      padding: 6px;
+      font-size: 14px;
+    }
+  
+    .main {
+      margin-top: 120px;
+      padding: 10px;
+    }
+  
+    .main h1 {
+      font-size: 1.5em;
+    }
+  
+    .dashboard-layout {
+      flex-direction: column;
+      padding: 0 10px;
+      gap: 10px;
+    }
+  
+    .insights-row {
+      flex-direction: column;
+      gap: 10px;
+    }
+  
+    .insight-card {
+      padding: 15px;
+    }
+  
+    .icon-circle {
+      font-size: 30px !important;
+    }
+  
+    .insight-info h3 {
+      font-size: 14px;
+    }
+  
+    .insight-info h1 {
+      font-size: 20px;
+    }
+  
+    .text-muted {
+      font-size: 10px;
+    }
+  
+    .progress {
+      width: 60px;
+      height: 60px;
+    }
+  
+    .number {
+      font-size: 14px;
+    }
+  
+    .info th,
+    .info td {
+      font-size: 14px;
+      padding: 8px;
+    }
+  
+    .right-column {
+      max-width: 100%;
+    }
+  
+    .updates-section {
+      padding: 15px;
+    }
+  
+    .updates-section h3 {
+      font-size: 16px;
+    }
+  
+    .message p {
+      font-size: 12px;
+    }
+  }
+  
+  @media (hover: none) {
+    .header-icon:active {
+      background-color: #8ba0a5;
+      color: white;
+    }
+  
+    #account button:active {
+      background-color: #f9f9f9;
+      border: 1px solid #8ba0a5;
+    }
+  
+    .btn:active {
+      background-color: #b0c4c4;
+    }
+  
+    .btn-cancel:active {
+      background-color: #fff5f0;
+    }
+  }

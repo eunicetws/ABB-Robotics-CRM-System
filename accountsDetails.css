@@ -1,0 +1,181 @@
+/* Two-column layout */
+.details-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+    gap: 20px;
+}
+.account-details-sidebar {
+    padding: 20px;
+    background-color: #f5f7fa;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.account-details-sidebar h2 {
+    font-family: "Exo", cursive;
+    color: #3e474a;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.detail-item {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.detail-item label {
+    font-family: "Exo", cursive;
+    color: #3e474a;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.edit-input {
+    width: 100%;
+    max-width: 300px;
+    padding: 8px;
+    border: 1px solid #3e474a;
+    border-radius: 4px;
+    font-family: "Exo", cursive;
+    font-size: 14px;
+    background-color: #fff;
+}
+
+.edit-input:not([readonly]):not([disabled]) {
+    background-color: #f0f4f8;
+    border-color: #3e474a;
+}
+
+.edit-input:focus {
+    outline: none;
+    background-color: #fff;
+    border-color: #3e474a; /* or any color you prefer */
+    box-shadow: none; /* prevent default browser glow */
+}
+
+select:focus {
+    border-color: #3e474a;
+    outline: none;
+    box-shadow: none;
+}
+
+.edit-input[type="select"] {
+    width: 100%;
+    max-width: 300px;
+    padding: 8px;
+    border: 1px solid #3e474a;
+    border-radius: 4px;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"><path fill="%233e474a" d="M7 10l5 5 5-5z"/></svg>') no-repeat right 10px center;
+    background-size: 12px;
+    appearance: none;
+    font-family: "Exo", cursive;
+    font-size: 14px;
+}
+
+.detail-item span {
+    font-family: "Exo", cursive;
+    color: #3e474a;
+    font-size: 14px;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.account-btn {
+    padding: 10px 20px;
+    background-color: #4c585b;
+    color: #ECEFF1;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: "Exo", cursive;
+    font-size: 14px;
+}
+
+.account-btn:hover:not(:disabled) {
+    background-color: #5a676a;
+}
+
+.account-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.activity-timeline {
+    padding: 20px;
+}
+
+.activity-timeline h2 {
+    font-family: "Exo", cursive;
+    color: #3e474a;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.timeline-entry {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.timeline-date {
+    font-family: "Exo", cursive;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.timeline-content {
+    font-family: "Exo", cursive;
+    color: #3e474a;
+    font-size: 14px;
+}
+
+.timeline-content p {
+    margin: 0 0 5px 0;
+    font-family: "Exo", cursive;
+    color: #3e474a;
+    font-size: 14px;
+}
+
+.timeline-content .text-muted {
+    font-family: "Exo", cursive;
+    font-size: 12px;
+    color: #6b7280;
+    margin: 0;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .details-container {
+        flex-direction: column;
+        padding: 0 10px;
+        gap: 10px;
+    }
+  
+    .account-details-sidebar {
+        max-width: 100%;
+    }
+  
+    .edit-input {
+        max-width: 100%;
+    }
+  
+    .button-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+  
+    .account-btn {
+        width: 100%;
+    }
+}

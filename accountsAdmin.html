@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&family=Russo+One&display=swap');
+  </style> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <link rel="stylesheet" href="accountsAdmin.css">
+  <link rel="stylesheet" href="admin.css">
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="accountsAdmin.js" defer></script>
+  <script src="session.js" defer></script>
+  <title>ABB Robotics</title>
+  <link rel="icon" href="images/logo.png">
+</head>
+<body>
+  <header class="sticky-header">
+    <div class="logo">
+      <img src="images/logo.png" alt="ABB Robotics Logo" width="75" height="75">
+      <h1>ABB Robotics</h1>
+    </div>
+    <nav class="navbar">
+      <div class="nav-wrapper">
+        <ul class="navigation">
+          <li><a href="homepageAdmin.html">HOME</a></li>
+          <li><a href="customerAdmin.html">CUSTOMERS</a></li>
+          <li><a href="intAdmin.html">INTERACTIONS</a></li>
+          <li><a href="productsAdmin.html">PRODUCTS</a></li>
+          <li><a href="leadAdmin.html">LEADS</a></li>
+          <li><a href="salesAdmin.html">SALES</a></li>
+          <li><a href="accountsAdmin.html">ACCOUNTS</a></li>
+        </ul>
+      </div>
+      <div class="profile-icon">
+        <a href="login.html">
+          <span class="material-symbols-outlined header-icon">account_circle</span>
+          <section id="account" class="icon-dropdown-content">
+            <p id="account-status">You are not signed in</p>
+            <div class="account-buttons">
+              <button id="login-btn" class="account-btn">Log In</button>
+              <button id="signin-btn" class="account-btn">Sign Up</button>
+              <button id="logout-btn" class="account-btn hidden">Log Out</button>
+            </div>
+          </section>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="header-controls">
+    <div class="title">
+        <h1>Existing Accounts</h1>
+    </div>
+    <div class="search">
+        <form action="#">
+            <input type="text" placeholder="Search..." name="search">
+            <button>
+                <span class="material-symbols-outlined">search</span>
+            </button>
+        </form>
+    </div>
+  </div>
+    <div class="button-container">
+      <button class="btn-create" onclick="showAccountForm()">Create New Account</button>
+    </div>
+
+  <!-- Account Creation Form (Modal) -->
+  <div id="accountForm" class="modal" style="display: none;">
+    <div class="modal-content">
+    <span class="close" onclick="closeAccountForm()"></span>
+      <h2>Create New Account</h2>
+      <form id="create-account-form">
+        <div class="form-grid">
+          <div class="form-column">
+            <div class="textbox">
+              <input type="text" id="account-username" name="username" required>
+              <label for="account-username">Username *</label>
+            </div>
+            <div class="textbox">
+              <input type="email" id="account-email" name="email" required>
+              <label for="account-email">Email *</label>
+            </div>
+          </div>
+          <div class="form-column">
+            <div class="textbox">
+              <input type="password" id="account-password" name="password" required>
+              <label for="account-password">Password *</label>
+            </div>
+            <div class="textbox">
+              <select id="account-role" name="role" required>
+                <option value="Admin">Admin</option>
+                <option value="Sales Representative">Sales Representative</option>
+              </select>
+              <label for="account-role">Role *</label>
+            </div>
+          </div>
+        </div>
+        <div class="form-buttons">
+          <button type="submit" class="btn">Create Account</button>
+          <button type="button" class="btn-cancel" onclick="closeAccountForm()">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="accounts-section">
+    <div class="accounts-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Username</th>
+            <th>Email</th>
+            <th>Role</th>
+            <th>Created Date</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="accountsTableBody">
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
